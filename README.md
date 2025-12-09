@@ -1,4 +1,6 @@
-# bun-react-tailwind-shadcn-template
+# Bulk Vercel Deployment Manager
+
+![Screenshot](screenshot.png)
 
 To install dependencies:
 
